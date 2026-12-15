@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Yves Aimé Ebanda — Data Analyst, BI, scoring, IA appliquée</title>
-<meta name="description" content="Portfolio de Yves Aimé Ebanda : data analyst BI, scoring et IA appliquée. Recherche une alternance M2.">
+<title>Yves Aimé Ebanda — Portfolio Data & IA</title>
+<meta name="description" content="Projets data, BI et intelligence artificielle de Yves Aimé Ebanda. Recherche une alternance dès janvier 2027.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;0,6..96,700;1,6..96,600&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
@@ -74,6 +74,36 @@ details[open] .bar i{animation:g .8s cubic-bezier(.2,.7,.2,1) both}
 .close p{font-family:"Bodoni Moda","Bodoni 72",Didot,serif;font-size:clamp(26px,3.6vw,38px);line-height:1.18;max-width:17em;font-weight:500;text-wrap:balance}
 .close .links{margin-top:24px;display:flex;flex-wrap:wrap;gap:12px 34px;font-size:18px}
 .close a{text-underline-offset:5px;text-decoration-color:var(--gold)}
+.availability{display:inline-flex;align-items:center;gap:9px;margin-top:24px;padding:8px 13px;border:1px solid var(--rule);border-radius:999px;color:var(--mute);font-size:15px}
+.availability:before{content:"";width:8px;height:8px;border-radius:50%;background:#73916E;box-shadow:0 0 0 4px color-mix(in srgb,#73916E 16%,transparent)}
+.project-intro{max-width:38em;color:var(--mute);margin:-12px 0 30px}
+.project-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.project{border:1px solid var(--rule);background:color-mix(in srgb,var(--bg) 90%,var(--tint));padding:22px 23px 20px;min-height:100%;display:flex;flex-direction:column;transition:transform .2s ease,border-color .2s ease}
+.project:hover{transform:translateY(-3px);border-color:var(--gold)}
+.project-top{display:flex;align-items:center;justify-content:space-between;gap:12px;color:var(--gold);font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase}
+.project-index{font-family:"Bodoni Moda",serif;font-size:30px;font-style:italic;line-height:1}
+.project h3{font-family:"Bodoni Moda","Bodoni 72",Didot,serif;font-size:25px;line-height:1.15;font-weight:700;margin:17px 0 9px}
+.project p{color:var(--mute);font-size:16px;line-height:1.55}
+.project-result{margin-top:16px;padding-top:13px;border-top:1px solid var(--rule);color:var(--ink)!important;font-size:15px!important}
+.project-result b{color:var(--gold);font-weight:600}
+.chips{display:flex;flex-wrap:wrap;gap:7px;margin-top:auto;padding-top:17px}
+.chips span{border:1px solid var(--rule);border-radius:999px;padding:3px 9px;font-size:12px;color:var(--mute);line-height:1.5}
+.feature{grid-column:span 2;display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:center;background:var(--wine);color:var(--rtx);border:0;padding:27px 30px}
+.feature h3{font-size:29px;margin:9px 0}
+.feature p,.feature .project-result{color:var(--rdim)!important}
+.feature .project-result{border-color:rgba(210,178,122,.35)}
+.feature .project-top,.feature .project-index{color:var(--rgold)}
+.feature .chips span{border-color:rgba(210,178,122,.4);color:var(--rtx)}
+.metric-row{display:flex;flex-wrap:wrap;gap:12px;margin:30px 0 0}
+.metric{border-left:2px solid var(--gold);padding:3px 15px}
+.metric b{display:block;font:500 27px/1.1 "Bodoni Moda",serif;color:var(--gold)}
+.metric span{font-size:13px;color:var(--mute)}
+.profile-grid{display:grid;grid-template-columns:1fr 1fr;gap:25px}
+.profile-grid h3{font-family:"Bodoni Moda",serif;font-size:23px;margin-bottom:8px}
+.profile-grid p,.profile-grid li{color:var(--mute);font-size:16px}
+.profile-grid ul{list-style:none}
+.profile-grid li{margin:0 0 8px;padding-left:17px;position:relative}
+.profile-grid li:before{content:"";position:absolute;left:0;top:.7em;width:7px;height:7px;background:var(--gold);transform:rotate(45deg)}
 @media (max-width:900px){
 .shell{grid-template-columns:1fr}
 aside{position:static;padding:36px 24px 28px;gap:22px}
@@ -90,6 +120,9 @@ summary{grid-template-columns:104px minmax(0,1fr) 22px;gap:12px}
 .det dd{margin-bottom:10px}
 .tools{grid-template-columns:1fr}
 .tools dt{border-bottom:none;padding-bottom:0}
+.project-grid{grid-template-columns:1fr}
+.feature{grid-column:auto;grid-template-columns:1fr}
+.profile-grid{grid-template-columns:1fr}
 }
 @media (prefers-reduced-motion:reduce){details[open] .bar i{animation:none}html{scroll-behavior:auto}}
 </style>
@@ -99,73 +132,75 @@ summary{grid-template-columns:104px minmax(0,1fr) 22px;gap:12px}
 <div class="railcol"><aside>
   <div>
     <h1><span>Yves</span> <span>Aimé</span> <span>Ebanda</span></h1>
-    <p class="role"><span>Data analyst</span><span>BI, scoring, IA appliquée</span></p>
+    <p class="role"><span>Data & intelligence artificielle</span><span>BI · Data engineering · IA</span></p>
   </div>
   <nav aria-label="Navigation">
-    <a href="#resultats">Résultats</a><a href="#parcours">Parcours</a><a href="#outils">Outils</a><a href="#contact">Contact</a>
+    <a href="#projets">Projets</a><a href="#resultats">Résultats</a><a href="#profil">Profil</a><a href="#outils">Outils</a><a href="#contact">Contact</a>
   </nav>
   <div class="rcontact">Boulogne-Billancourt<br><a href="mailto:ebanndayvez@gmail.com">ebanndayvez@gmail.com</a><br><a href="https://github.com/mickePY">github.com/mickePY</a></div>
 </aside></div>
 
 <main>
-<section>
-  <p class="lede">Je rends les chiffres fiables, puis je les rends utiles.</p>
-  <p class="intro">Étudiant en <b>Master Data Analyst à IA School</b> (M1 validé), j'ai travaillé auprès d'un client bancaire chez Capgemini Invent, construit un modèle de scoring crédit à 87 % de précision et livré des dashboards qui ont réduit de 60 % le temps de reporting. Je cherche une <b>alternance M2</b>.</p>
+<section class="hero">
+  <p class="lede">De la donnée brute à la décision qui compte.</p>
+  <p class="intro">Étudiant en <b>Master 2 Data & IA</b>, je conçois des projets qui relient analyse, visualisation et intelligence artificielle : des pipelines vérifiables aux assistants conversationnels. Je recherche une <b>alternance dès janvier 2027</b> en Data, BI ou IA appliquée.</p>
+  <div class="availability">Alternance dès janvier 2027 <span>·</span> rythme 3 semaines entreprise / 1 semaine école</div>
+  <div class="metric-row"><div class="metric"><b>7</b><span>projets data & IA</span></div><div class="metric"><b>−60 %</b><span>temps de reporting</span></div><div class="metric"><b>87 %</b><span>précision du scoring</span></div></div>
+</section>
+
+<section id="projets">
+  <h2>Projets sélectionnés</h2>
+  <p class="project-intro">Des cas concrets qui couvrent l'ensemble du cycle de la donnée : ingestion, qualité, analyse, modélisation et restitution.</p>
+  <div class="project-grid">
+    <article class="project feature">
+      <div><div class="project-top"><span>IA générative · 2026</span><span class="project-index">01</span></div><h3>Agent conversationnel text-to-SQL + RAG</h3><p>Un assistant qui choisit entre interroger une base de données en lecture seule et rechercher dans la documentation métier.</p></div>
+      <div><p class="project-result"><b>Conçu avec des garde-fous :</b> requêtes SELECT uniquement, sources citées, journalisation et tests automatisés.</p><div class="chips"><span>LLM</span><span>RAG</span><span>SQLite</span><span>FAISS</span><span>Embeddings</span></div></div>
+    </article>
+    <article class="project"><div class="project-top"><span>Data engineering · 2026</span><span class="project-index">02</span></div><h3>Pipeline de données : qualité de l'eau</h3><p>Collecte depuis une API publique et des fichiers, contrôles qualité automatisés, orchestration et versionnement des données.</p><p class="project-result"><b>Conformité intégrée :</b> pseudonymisation RGPD et registre de traitements.</p><div class="chips"><span>Python</span><span>Airflow</span><span>Great Expectations</span><span>DVC</span></div></article>
+    <article class="project"><div class="project-top"><span>Recommandation · 2026</span><span class="project-index">03</span></div><h3>Système de recommandation de livres</h3><p>Comparaison de cinq approches, de la popularité au modèle hybride, avec une séparation temporelle sans fuite de données.</p><p class="project-result"><b>Évaluation :</b> P@10, NDCG@10 et couverture.</p><div class="chips"><span>Python</span><span>Scikit-learn</span><span>SciPy</span><span>TF-IDF</span><span>SVD</span></div></article>
+    <article class="project"><div class="project-top"><span>Business intelligence · sept. 2025 – janv. 2026</span><span class="project-index">04</span></div><h3>Pilotage de la performance réseau</h3><p>Trois dashboards interconnectés pour suivre la performance et rendre le reporting plus fluide.</p><p class="project-result"><b>−60 %</b> de temps de reporting ; documentation livrée et équipes formées.</p><div class="chips"><span>Power BI</span><span>DAX</span><span>SQL</span></div></article>
+    <article class="project"><div class="project-top"><span>Machine learning · oct. 2024 – févr. 2025</span><span class="project-index">05</span></div><h3>Scoring crédit & segmentation des adhérents</h3><p>Random Forest appliquée à 10 000 profils, complétée par une segmentation RFM, un tableau de bord et un pipeline ETL automatisé.</p><p class="project-result"><b>87 % de précision</b> sur le modèle de scoring.</p><div class="chips"><span>Python</span><span>SQL</span><span>Scikit-learn</span><span>Power BI</span><span>RFM</span></div></article>
+    <article class="project"><div class="project-top"><span>Marketing analytics · mars – juil. 2025</span><span class="project-index">06</span></div><h3>Fidélisation & analyse de sentiment</h3><p>Segmentation de 15 000 adhérents en cinq profils, analyse de sentiment sur 6 000 avis et automatisation du rapport hebdomadaire.</p><p class="project-result"><b>+12 % de conversion.</b></p><div class="chips"><span>Python</span><span>PostgreSQL</span><span>K-Means</span><span>NLP</span></div></article>
+    <article class="project"><div class="project-top"><span>Visualisation · oct. 2026</span><span class="project-index">07</span></div><h3>Rapport de pilotage Power BI : énergie</h3><p>Modèle en étoile, mesures DAX de comparaison (N−1, conditionnelles, classement) et visuel Python.</p><p class="project-result">Restitution en 5 minutes avec recommandations et limites.</p><div class="chips"><span>Power BI</span><span>DAX</span><span>Python</span></div></article>
+  </div>
 </section>
 
 <section id="resultats">
-  <h2>Cinq résultats</h2>
-  <details open>
-    <summary><span class="num">87 %</span><span class="st">Scoring crédit<small>précision d'un modèle Random Forest</small></span></summary>
-    <div class="det"><dl><dt>Contexte</dt><dd>Environ 10 000 profils à classer selon leur risque.</dd><dt>Méthode</dt><dd>Classification par Random Forest, avec Python et Scikit-learn.</dd><dt>Résultat</dt><dd>87 % de précision.</dd></dl>
-    <div class="bars"><div class="bar"><span>Précision</span><b><i class="on" style="--w:87%"></i></b><em>87</em></div><p class="note">Sur une échelle de 100.</p></div></div>
-  </details>
-  <details>
-    <summary><span class="num">20 h</span><span class="st">Automatisation des flux<small>gagnées chaque semaine chez Capgemini Invent</small></span></summary>
-    <div class="det"><dl><dt>Contexte</dt><dd>Stage de consultant data analyst auprès d'un client bancaire, de juin à décembre 2023.</dd><dt>Méthode</dt><dd>Automatisation des flux de données avec Python et des API.</dd><dt>Résultat</dt><dd>20 heures gagnées par semaine. En parallèle : solutions BI déployées sous Tableau et SQL Server, indicateurs de performance pour les processus de crédit.</dd></dl></div>
-  </details>
-  <details>
-    <summary><span class="num">−60 %</span><span class="st">Pilotage de la performance réseau<small>de temps de reporting en moins</small></span></summary>
-    <div class="det"><dl><dt>Contexte</dt><dd>Un reporting long à produire pour piloter la performance d'un réseau.</dd><dt>Méthode</dt><dd>Trois dashboards Power BI, mesures DAX, données SQL.</dd><dt>Résultat</dt><dd>Temps de reporting réduit de 60 %. Documentation livrée et équipe formée.</dd></dl>
-    <div class="bars"><div class="bar"><span>Avant</span><b><i style="--w:100%"></i></b><em>100</em></div><div class="bar"><span>Après</span><b><i class="on" style="--w:40%"></i></b><em>40</em></div><p class="note">Temps de reporting, indice base 100.</p></div></div>
-  </details>
-  <details>
-    <summary><span class="num">+25 %</span><span class="st">Stage chez Carrefour Market<small>d'efficacité opérationnelle</small></span></summary>
-    <div class="det"><dl><dt>Contexte</dt><dd>Des données opérationnelles hétérogènes.</dd><dt>Méthode</dt><dd>Nettoyage et consolidation, puis création de tableaux de bord.</dd><dt>Résultat</dt><dd>+25 % d'efficacité opérationnelle.</dd></dl>
-    <div class="bars"><div class="bar"><span>Avant</span><b><i style="--w:80%"></i></b><em>100</em></div><div class="bar"><span>Après</span><b><i class="on" style="--w:100%"></i></b><em>125</em></div><p class="note">Efficacité opérationnelle, indice base 100.</p></div></div>
-  </details>
-  <details>
-    <summary><span class="num">+12 %</span><span class="st">Marketing analytics et fidélisation<small>de conversion</small></span></summary>
-    <div class="det"><dl><dt>Contexte</dt><dd>Environ 15 000 membres et 6 000 avis clients à exploiter.</dd><dt>Méthode</dt><dd>Segmentation K-Means et analyse de sentiment (NLP).</dd><dt>Résultat</dt><dd>+12 % de conversion.</dd></dl>
-    <div class="bars"><div class="bar"><span>Avant</span><b><i style="--w:89%"></i></b><em>100</em></div><div class="bar"><span>Après</span><b><i class="on" style="--w:100%"></i></b><em>112</em></div><p class="note">Taux de conversion, indice base 100.</p></div></div>
-  </details>
+  <h2>Quelques résultats</h2>
+  <div class="tl">
+    <div class="ev"><div class="when">Business intelligence</div><h3>Reporting réseau</h3><ul><li>Trois dashboards interconnectés.</li><li>60 % de temps de reporting en moins ; documentation livrée et équipes formées.</li></ul></div>
+    <div class="ev"><div class="when">Machine learning</div><h3>Scoring & segmentation</h3><ul><li>87 % de précision sur un scoring Random Forest de 10 000 profils.</li><li>Pipeline ETL automatisé et restitution Power BI.</li></ul></div>
+    <div class="ev"><div class="when">Marketing analytics</div><h3>Fidélisation client</h3><ul><li>15 000 adhérents segmentés en cinq profils et 6 000 avis analysés.</li><li>+12 % de conversion et rapport hebdomadaire automatisé.</li></ul></div>
+  </div>
 </section>
 
-<section id="parcours">
-  <h2>Parcours</h2>
-  <div class="tl">
-    <div class="ev"><div class="when">En cours</div><h3>Master Data Analyst, IA School</h3><ul><li>Boulogne-Billancourt, première année validée.</li><li>Recherche d'une alternance pour la deuxième année.</li></ul></div>
-    <div class="ev"><div class="when">Juin – décembre 2023, Paris</div><h3>Capgemini Invent, consultant data analyst (stage)</h3><ul><li>Déploiement de solutions BI pour un client bancaire (Tableau, SQL Server).</li><li>Construction d'indicateurs de performance pour l'optimisation des processus de crédit.</li><li>Automatisation des flux de données (Python et API) : 20 h gagnées par semaine.</li></ul></div>
-    <div class="ev"><div class="when">Stage</div><h3>Carrefour Market</h3><ul><li>Nettoyage et consolidation de données hétérogènes.</li><li>Création de tableaux de bord, +25 % d'efficacité opérationnelle.</li></ul></div>
+<section id="profil">
+  <h2>Profil & formation</h2>
+  <div class="profile-grid">
+    <div><h3>Formation</h3><ul><li>Master 2 Data & IA, Chef de projet Data & IA (niveau 7, RNCP 41813), Nexa Digital School, 2026–2027</li><li>Master 1 Data Analyst validé, IA School, 2024–2025</li><li>Bachelor Business & IA, mention Bien, IA School, 2023–2024</li></ul></div>
+    <div><h3>Expérience</h3><ul><li>Data Analyst freelance, client agroalimentaire — août 2026 : analyse exploratoire et notebook commenté.</li><li>Assistant Data Analyst, stage, Carrefour Market, Yaoundé — janv. à juin 2023 : données ventes, CRM et terrain ; tableaux de bord dynamiques (+25 % d’efficacité opérationnelle).</li><li>Équipier polyvalent, Auchan — 6 mois.</li></ul></div>
+    <div><h3>Certifications</h3><ul><li>Google Career Certificate : Python et analyse de données.</li><li>Microsoft Learn : parcours analyste de données.</li></ul></div>
+    <div><h3>Langues</h3><ul><li>Français — langue maternelle.</li><li>Anglais — courant.</li></ul></div>
   </div>
 </section>
 
 <section id="outils">
-  <h2>Outils</h2>
+  <h2>Boîte à outils</h2>
   <dl class="tools">
-    <dt>Data et programmation</dt><dd>Python (Pandas, NumPy, Scikit-learn, TensorFlow), SQL (SQL Server, MySQL, PostgreSQL), MongoDB</dd>
-    <dt>BI et visualisation</dt><dd>Power BI (DAX), Tableau, R Shiny, Matplotlib</dd>
-    <dt>IA appliquée</dt><dd>Scoring, classification, clustering, analyse de sentiment (NLP)</dd>
-    <dt>Automatisation</dt><dd>Flux de données Python et API REST, web scraping</dd>
-    <dt>Méthode</dt><dd>Git et GitHub, documentation, formation d'équipe</dd>
+    <dt>Data & programmation</dt><dd>Python, Pandas, Scikit-learn, TensorFlow, SQL, PostgreSQL, SQLite</dd>
+    <dt>IA & modélisation</dt><dd>Machine learning, séries temporelles, NLP, LLM, RAG, embeddings, recommandation</dd>
+    <dt>Data engineering</dt><dd>Airflow, Great Expectations, DVC, Docker, FastAPI, Git</dd>
+    <dt>BI & visualisation</dt><dd>Power BI, DAX, Tableau, Plotly, Excel avancé</dd>
+    <dt>Conformité & projet</dt><dd>RGPD, AI Act, cadrage de besoin, restitution</dd>
   </dl>
 </section>
 
 <section id="contact" class="close">
-  <p>Disponible dès maintenant pour une alternance M2 en data analyse, BI, risque et IA appliquée.</p>
-  <div class="links"><a href="mailto:ebanndayvez@gmail.com">ebanndayvez@gmail.com</a><a href="https://github.com/mickePY">github.com/mickePY</a></div>
+  <p>Vous cherchez un profil qui relie data, BI et IA appliquée ? Parlons de votre projet.</p>
+  <div class="links"><a href="mailto:ebanndayvez@gmail.com">Écrire un e-mail</a><a href="https://github.com/mickePY">GitHub</a></div>
 </section>
 </main>
 </div>
 </body>
 </html>
+
